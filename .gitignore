@@ -1,0 +1,7 @@
+*.class
+*.jar
+*.json
+.vscode/
+bin/
+lib/
+*.vscode/
